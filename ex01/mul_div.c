@@ -10,11 +10,12 @@
 
 void mul_div_long (int a, int b, int *mul, int *div)
 {
-    *div = a/b;
     *mul = a*b;
 
     if (b == 0)
         *div = 42;
+    else
+        *div = a/b;
 }
 
 void mul_div_short (int *a, int *b)
