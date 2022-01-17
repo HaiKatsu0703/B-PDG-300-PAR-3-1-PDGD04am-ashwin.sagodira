@@ -17,8 +17,7 @@ void concat_strings (const char *str1, const char *str2, char **res)
 
     for (i; i < strlen(str1); ++i)
         res[0][i] = str1[i];
-    for (int j = 0; j < strlen(str2); ++j) {
-        ++i;
+    for (int j = 0; j < strlen(str2); ++j, ++i) {
         res[0][i] = str2[j];
     }
 }
@@ -30,8 +29,7 @@ void concat_struct (concat_t *str)
 
     for (i; i < strlen(str->str1); ++i)
         str->res[i] = str->str1[i];
-    for (int j = 0; j < strlen(str->str2); ++j) {
-        ++i;
+    for (int j = 0; j < strlen(str->str2); ++j, ++i) {
         str->res[i] = str->str2[j];
     }
 }
