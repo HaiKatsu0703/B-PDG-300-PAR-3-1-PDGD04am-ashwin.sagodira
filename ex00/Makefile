@@ -1,8 +1,8 @@
 ##
-## EPITECH PROJECT, 2020
-## makefile
+## EPITECH PROJECT, 2022
+## Makefile
 ## File description:
-## makefile
+## Makefile
 ##
 
 SRC	=	z.c	\
