@@ -39,7 +39,7 @@ void print_upper (const char *str)
 void print_42 (const char *str)
 {
     printf("%d\n", 42);
-} 
+}
 
 void do_action (action_t action, const char *str)
 {

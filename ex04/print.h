@@ -14,5 +14,5 @@ typedef enum action_e
     PRINT_UPPER,
     PRINT_42,
 
-    PRINT_COUNT /* Number of actions */
+    PRINT_COUNT
 }   action_t;

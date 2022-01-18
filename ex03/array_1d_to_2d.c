@@ -14,7 +14,7 @@ void array_1d_to_2d (const int *array, size_t height, size_t width, int ***res)
     int pos = 0;
     int **str = NULL;
 
-    str = malloc(sizeof(int *) * height + 1);   
+    str = malloc(sizeof(int *) * height + 1);
     for (int i = 0; i < height; i++) {
         str[i] = malloc(sizeof(int) * width + 1);
         for (int j = 0; j < width; j++) {
